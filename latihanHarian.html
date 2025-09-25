@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+<!-- soal 6 -->
+<!-- Username :<input type="text" id="username" placeholder="masukkan username">
+<button onclick="simpanUsername()"> simpan</button>
+<p id="hasil"></p> -->
+
+<!-- soal 7 -->
+<!-- <button onclick="tampilkanUsername()">Tampilkan</button> -->
+
+<!-- soal 8 -->
+  <!-- <form id="loginForm">
+    <label>Username:</label>
+    <input type="text" id="username" required>
+    <br><br>
+    <label>Password:</label>
+    <input type="password" id="password" required>
+    <br><br>
+    <button type="submit">Login</button>
+  </form>
+  <p id="hasil"></p> -->
+
+<!-- soal 9 -->
+ <!-- <button onclick="hapusDataLogin()">hapus data login</button> -->
+
+<!-- soal 10 -->
+ <!-- <p id="value">0</p>
+  <button id="inc">+1</button> -->
+
+<!-- soal 11 -->
+ <!-- <select id="pilihan">
+  <option value="light">light</option>
+  <option value="dark">dark</option>
+ </select> -->
+
+<!-- soal 12 -->
+ <!-- <button id="light" class="light-btn">Light Mode</button>
+    <button id="dark" class="dark-btn">Dark Mode</button> -->
+
+<!-- soal 13 ,14 dan 15-->
+<!-- <input type="text" id="barang" placeholder="masukkan nama barang ">
+ <button id="clearBtn">Clear All</button>
+<ul id="list"></ul> -->
+
+<!-- soal 16 dan 17 -->
+<!-- <form id="biodataForm">
+    Nama: <input type="text" id="nama" required><br><br>
+    Umur: <input type="number" id="umur" required><br><br>
+    Email: <input type="email" id="email" required><br><br>
+    <button type="submit">Simpan</button>
+  </form>
+  <p id="output"></p> -->
+<!-- 
+soal 18 dan 19-->
+  <!-- <form id="form">
+    Username: <input type="text" id="username" required>
+    <button type="submit">Submit</button>
+  </form>
+ <button id="ganti">Ganti Username</button>
+  <p id="pesan"></p> -->
+
+<!-- soal 20 -->
+  <!-- <form id="loginForm">
+    Username: <input type="text" id="username"><br><br>
+    <label>
+      <input type="checkbox" id="rememberMe"> Remember Me
+    </label><br><br>
+    <button type="submit">Login</button>
+  </form> -->
+
+
+<script>
+
+// soal 6
+// function simpanUsername() {
+// let username = document.getElementById('username').value;
+// localStorage.setItem('username', username);
+// document.getElementById('hasil').innerHTML = 'Data disimpan';
+// }
+
+
+// soal 7
+// function tampilkanUsername() {
+// let username = localStorage.getItem('username')
+// document.getElementById('hasil').innerHTML =  username;
+// }
+
+
+// soal 8
+// const form = document.getElementById('loginForm');
+// form.addEventListener('submit', function(event) {
+//   event.preventDefault();
+
+//   let username = document.getElementById('username').value;
+//   let password = document.getElementById('password').value;
+
+//   localStorage.setItem('username', username);
+//   localStorage.setItem('password', password);
+
+//   document.getElementById('hasil').innerHTML = 'Data disimpan';
+
+// });
+
+// soal 9
+// function hapusDataLogin ()  {
+//   localStorage.removeItem('username');
+//   localStorage.removeItem('password');
+//   document.getElementById('hasil').innerHTML = 'Data dihapus';
+// }
+
+// soal 10
+//  const KEY = "counter";
+
+//     let counter = parseInt(localStorage.getItem(KEY)) || 0;
+
+//     const valueEl = document.getElementById("value");
+//     const incBtn = document.getElementById("inc");
+
+//     valueEl.textContent = counter;
+
+//     incBtn.addEventListener("click", () => {
+//       counter++;
+//       valueEl.textContent = counter;
+//       localStorage.setItem(KEY, counter);
+//     });
+
+
+// soal 11
+// const select = document.getElementById("pilihan");
+// select.addEventListener("change", function() {
+//   const selectedValue = select.value;
+//   localStorage.setItem("theme", selectedValue);
+//   document.body.className = selectedValue;
+// });
+
+// const savedTheme = localStorage.getItem("theme");
+// if (savedTheme) {
+//   document.body.className = savedTheme;
+// } 
+
+// soal 12
+//  const KEY = "theme";
+
+//     if (localStorage.getItem(KEY) === "dark") {
+//       document.body.classList.add("dark");
+//     } else {
+//       document.body.classList.add("light");
+//     }
+
+//     document.getElementById("light").addEventListener("click", () => {
+//       document.body.classList.remove("dark");
+//       document.body.classList.add("light");
+//       localStorage.setItem(KEY, "light");
+//     });
+
+//     document.getElementById("dark").addEventListener("click", () => {
+//       document.body.classList.remove("light");
+//       document.body.classList.add("dark");
+//       localStorage.setItem(KEY, "dark");
+//     });
+
+
+// soal 13 dan 14
+    // const KEY = "list";
+
+    // let belanja = JSON.parse(localStorage.getItem(KEY)) || [];
+
+    // const input = document.getElementById("barang");
+    // const list = document.getElementById("list");
+    // const btn = document.getElementById("tambah");
+
+    // function render() {
+    //   list.innerHTML = "";
+    //   belanja.forEach(item => {
+    //     const li = document.createElement("li");
+    //     li.textContent = item;
+    //     list.appendChild(li);
+    //   });
+    // }
+
+    // render();
+
+    // btn.addEventListener("click", () => {
+    //   const namaBarang = input.value.trim();
+    //   if (namaBarang) {
+    //     belanja.push(namaBarang);
+    //     localStorage.setItem(KEY, JSON.stringify(belanja)); // simpan array
+    //     render();
+    //     input.value = "";
+    //   }
+    // });
+
+// soal 15
+    // document.getElementById("clearBtn").addEventListener("click", function() {
+    //   localStorage.clear(); 
+    //   alert("Semua data localStorage telah dihapus!");
+    // });
+
+
+// soal 16 dan 17
+//  const form = document.getElementById("biodataForm");
+//     const output = document.getElementById("output");
+
+//     form.addEventListener("submit", function(e) {
+//       e.preventDefault();
+
+//       const nama = document.getElementById("nama").value;
+//       const umur = document.getElementById("umur").value;
+//       const email = document.getElementById("email").value;
+
+//       localStorage.setItem("nama", nama);
+//       localStorage.setItem("umur", umur);
+//       localStorage.setItem("email", email);
+
+//       output.innerText = `Nama: ${nama}, Umur: ${umur}, Email: ${email}`;
+//     });
+
+//     window.onload = function() {
+//       const nama = localStorage.getItem("nama");
+//       const umur = localStorage.getItem("umur");
+//       const email = localStorage.getItem("email");
+
+//       if (nama && umur && email) {
+//         output.innerText = `Nama: ${nama}, Umur: ${umur}, Email: ${email}`;
+//       } else {
+//         output.innerText = "Belum ada data tersimpan.";
+//       }
+//     };
+
+
+// soal 18 dan 19
+// const form = document.getElementById("form");
+//     const input = document.getElementById("username");
+//     const pesan = document.getElementById("pesan");
+//     const gantiBtn = document.getElementById("ganti");
+
+//     form.addEventListener("submit", function(e) {
+//       e.preventDefault();
+//       const username = input.value.trim();
+
+//       if (localStorage.getItem("username")) {
+//         pesan.textContent = " Username sudah pernah disimpan!";
+//       } else {
+//         localStorage.setItem("username", username);
+//         pesan.textContent = " Username berhasil disimpan!";
+//       }
+//     });
+
+//     gantiBtn.addEventListener("click", function() {
+//       const usernameBaru = prompt("Masukkan username baru:");
+//       if (usernameBaru) {
+//         localStorage.setItem("username", usernameBaru);
+//         pesan.textContent = " Username berhasil diganti menjadi: " + usernameBaru;
+//       }
+//     });
+
+//     window.onload = function() {
+//       const saved = localStorage.getItem("username");
+//       if (saved) {
+//         pesan.textContent = "Username tersimpan: " + saved;
+//       }
+//     }
+
+
+// soal 20
+//  const form = document.getElementById("loginForm");
+//     const usernameInput = document.getElementById("username");
+//     const rememberMe = document.getElementById("rememberMe");
+
+//     window.onload = function () {
+//       const savedUser = localStorage.getItem("username");
+//       if (savedUser) {
+//         usernameInput.value = savedUser;
+//         rememberMe.checked = true;
+//       }
+//     };
+
+//     form.addEventListener("submit", function (e) {
+//       e.preventDefault();
+//       const username = usernameInput.value;
+
+//       if (rememberMe.checked) {
+//         localStorage.setItem("username", username);
+//       } else {
+//         localStorage.removeItem("username");
+//       }
+
+//       alert("Login berhasil sebagai: " + username);
+//     });
+
+</script>
+</body>
+</html>
